@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Tree</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 data-i18n="title">Family Tree</h1>
+      <div class="controls"><label data-i18n="start_person">Start person:</label><select id="startPersonSelect"></select><button id="centerOnStart" class="btn" data-i18n="center">Center</button><select id="langToggle" title="Language"><option value="en">EN</option><option value="ru">RU</option></select>
+        <label>Start person:</label>
+        <select id="startPersonSelect"></select>
+        <button id="centerOnStart" class="btn">Center</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Tree view -->
+    <section id="treeView">
+      <div id="treeContainer"></div>
+    </section>
+
+    <!-- Person detail view -->
+    <section id="personView" class="hidden">
+      <button id="backToTree" class="btn back-btn">← Back to family tree</button>
+      <div id="personCard"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container small"><span data-i18n="tip">Tip: Click a node to open details. Use ↑ and ↓ chevrons to navigate parents/children.</span></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
